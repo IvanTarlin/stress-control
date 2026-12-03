@@ -476,6 +476,7 @@ document.addEventListener("DOMContentLoaded", () => {
       scenarioNext.hidden = false;
       scenarioNext.textContent = "Начать заново";
       scenarioNext.onclick = () => {
+        scenarioNext.textContent = "Дальше";
         scenarioIndex = 0;
         scenarioPoints = 0;
         scenarioNext.onclick = null;
@@ -581,7 +582,7 @@ document.addEventListener("DOMContentLoaded", () => {
       if (!isValid) return;
 
       if (feedbackStatus) {
-        feedbackStatus.textContent = `Спасибо, ${nameValue}. Сообщение проверено и не отправлено на сервер.`;
+        feedbackStatus.textContent = `Спасибо, ${nameValue}. Сообщение проверено, но не отправлено на сервер.`;
       }
       feedbackForm.reset();
     });
